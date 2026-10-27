@@ -532,6 +532,12 @@
       link: "https://chat.whatsapp.com/KAewpa7x1tOJgC5iasGxxH",
       creator: "",
     },
+    {
+      icon: `<i class="fa-brands fa-whatsapp" style="color:#25d366"></i>`,
+      label: "Delta India 🇮🇳",
+      link: "https://chat.whatsapp.com/LfDfPjXXCaw88WcmYW5Arp",
+      creator: "",
+    },
   ];
 </script>
 
