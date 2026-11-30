@@ -117,7 +117,7 @@
             target="_blank"
             href={lang == "zh-CN"
               ? "https://wwrm.lanzoue.com/delta-mobile"
-              : "https://github.com/delta-kim/delta_mobile_app/releases/download/2.0.4/delta_mobile_2.0.4.apk"}
+              : "https://github.com/delta-kim/delta_mobile_app/releases/download/2.0.6/app-release.apk"}
             class="transform hover:scale-105 hover:-translate-y-1 transition-all inline-block"
           >
             <img

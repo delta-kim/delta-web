@@ -265,7 +265,7 @@
     {
       icon: `<i class="fa-brands fa-telegram" style="color:#0088CC"></i>`,
       label: "Delta Iran 🇮🇷",
-      link: "https://t.me/DeltaIranian",
+      link: "https://t.me/Deltafarsi",
       creator: "alirezanoori38404@gamil.com",
     },
     {
@@ -300,12 +300,6 @@
     },
     {
       icon: `<i class="fa-brands fa-whatsapp" style="color:#25d366"></i>`,
-      label: "DELTA ACADEMY",
-      link: "https://whatsapp.com/channel/0029VbAP8Oa1CYoPxixKtC3B",
-      creator: "",
-    },
-    {
-      icon: `<i class="fa-brands fa-whatsapp" style="color:#25d366"></i>`,
       label: "DELTA COIN",
       link: "https://chat.whatsapp.com/Fwoc1RkrkrLHsUmAKLh3hP",
       creator: "",
@@ -326,12 +320,6 @@
       icon: `<i class="fa-brands fa-telegram" style="color:#0088CC"></i>`,
       label: "Comunitatea Delta 🇷🇴",
       link: "https://t.me/deltakimnetworkromania",
-      creator: "",
-    },
-    {
-      icon: `<i class="fa-brands fa-whatsapp" style="color:#25d366"></i>`,
-      label: "DELTA Kuki",
-      link: "https://chat.whatsapp.com/FxFxDAsKfBR3XroIDKQHmi",
       creator: "",
     },
     {
@@ -356,12 +344,6 @@
       icon: `<i class="fa-brands fa-whatsapp" style="color:#25d366"></i>`,
       label: "DELTA Tanzania 🇹🇿",
       link: "https://chat.whatsapp.com/CFk7onF96YE6XajMdJ5dcD",
-      creator: "",
-    },
-    {
-      icon: `<i class="fa-brands fa-whatsapp" style="color:#25d366"></i>`,
-      label: "Delta Kim 🇨🇮",
-      link: "https://chat.whatsapp.com/LVVMk6lb5YqKCMHADWFZCg",
       creator: "",
     },
     {
@@ -391,7 +373,7 @@
     {
       icon: `<i class="fa-brands fa-whatsapp" style="color:#25d366"></i>`,
       label: "Delta Francophone",
-      link: "https://chat.whatsapp.com/LkzhyLAJco91skDo3xMuL5?mode=ems_copy_c",
+      link: "https://whatsapp.com/channel/0029Vb76kFtJpe8YiGxAei31",
       creator: "",
     },
     {
@@ -403,7 +385,7 @@
     {
       icon: `<i class="fa-brands fa-whatsapp" style="color:#25d366"></i>`,
       label: "Delta 🇮🇳 India",
-      link: "https://chat.whatsapp.com/FZCpCo39DaC3QV5X4DKxBu",
+      link: "https://chat.whatsapp.com/JIKfS1oiv0I6Q5TyqHw60J",
       creator: "",
     },
     {
@@ -427,7 +409,7 @@
     {
       icon: `<i class="fa-brands fa-whatsapp" style="color:#25d366"></i>`,
       label: "DELTA Tanzania 🇹🇿",
-      link: "https://chat.whatsapp.com/C4uNO50NXM95K9ooG6RPvS",
+      link: "https://chat.whatsapp.com/I8LN0sNsw2S8aBlCsRTlVm",
       creator: "",
     },
     {
@@ -493,7 +475,7 @@
     {
       icon: `<i class="fa-brands fa-whatsapp" style="color:#25d366"></i>`,
       label: "DELTA Indonesia 🇮🇩",
-      link: "https://chat.whatsapp.com/Jsf5nHeX4kbBD8rjAG7H7M",
+      link: "https://chat.whatsapp.com/DlicB3Gf5B4EiCJa90AfGB",
       creator: "",
     },
     {
