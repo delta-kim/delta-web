@@ -84,7 +84,7 @@ pages_build_output_dir = ".svelte-kit/cloudflare"
 # binding = "MY_KV_NAMESPACE"
 # id = "<PRODUCTION_NAMESPACE_ID>"
 
-compatibility_flags = ["nodejs_compat_v2"]
+compatibility_flags = ["nodejs_compat", "nodejs_compat_v2"]
 kv_namespaces = [
   { binding = "KV", id = "0f090c2637c34c2bb3cdc97ffcf06fa0" }
 ]
