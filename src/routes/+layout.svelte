@@ -520,6 +520,12 @@
       link: "https://chat.whatsapp.com/LfDfPjXXCaw88WcmYW5Arp",
       creator: "",
     },
+    {
+      icon: `<i class="fa-brands fa-square-x-twitter" style="color:white"></i>`,
+      label: "Delta Iran",
+      link: "https://x.com/Deltakimiran",
+      creator: "",
+    },
   ];
 </script>
 
