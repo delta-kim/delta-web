@@ -354,8 +354,8 @@
     },
     {
       icon: `<i class="fa-brands fa-whatsapp" style="color:#25d366"></i>`,
-      label: "Delta Kim 🇺🇬",
-      link: "https://chat.whatsapp.com/LOCGoR41yXI8hQnKtf7flL",
+      label: "Delta Kim Uganda 🇺🇬",
+      link: "https://chat.whatsapp.com/F0Go3MUp05NDiTnXToibAq",
       creator: "",
     },
     {
@@ -515,15 +515,15 @@
       creator: "",
     },
     {
-      icon: `<i class="fa-brands fa-whatsapp" style="color:#25d366"></i>`,
-      label: "Delta India 🇮🇳",
-      link: "https://chat.whatsapp.com/LfDfPjXXCaw88WcmYW5Arp",
-      creator: "",
-    },
-    {
       icon: `<i class="fa-brands fa-square-x-twitter" style="color:white"></i>`,
       label: "Delta Iran",
       link: "https://x.com/Deltakimiran",
+      creator: "",
+    },
+    {
+      icon: `<i class="fa-brands fa-whatsapp" style="color:#25d366"></i>`,
+      label: "Delta Kim Tanzania",
+      link: "https://chat.whatsapp.com/KpjL4KoUonJI6qqOwL2qo3",
       creator: "",
     },
   ];
