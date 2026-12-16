@@ -1,6 +1,6 @@
 #:schema node_modules/wrangler/config-schema.json
 name = "delta-web"
-compatibility_date = "2023-05-18"
+compatibility_date = "2024-09-23"
 pages_build_output_dir = ".svelte-kit/cloudflare"
 
 # Automatically place your workloads in an optimal location to minimize latency.
@@ -84,7 +84,7 @@ pages_build_output_dir = ".svelte-kit/cloudflare"
 # binding = "MY_KV_NAMESPACE"
 # id = "<PRODUCTION_NAMESPACE_ID>"
 
-compatibility_flags = ["nodejs_compat_v2"]
+compatibility_flags = ["nodejs_compat"]
 kv_namespaces = [
   { binding = "KV", id = "0f090c2637c34c2bb3cdc97ffcf06fa0" }
 ]
