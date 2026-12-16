@@ -135,3 +135,8 @@ svelte.config.js
 DeepL.mjs
 google.fy.mjs
 postcss.*
+
+# Local wrangler/build artifacts and OS metadata
+.wrangler
+.DS_Store
+vite.config.ts.timestamp-*
